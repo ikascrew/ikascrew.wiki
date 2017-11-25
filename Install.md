@@ -17,4 +17,7 @@ Selected MinGW Base System "mingw32-gcc"
 
 ## Mac
 
-homebrew
+pkg-config --cflags opencv opencv opencv opencv opencv opencv opencv
+pkg-config: exec: "pkg-config": executable file not found in $PATH
+
+
